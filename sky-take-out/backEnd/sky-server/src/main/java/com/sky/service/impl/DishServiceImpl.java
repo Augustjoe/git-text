@@ -29,6 +29,11 @@ public class DishServiceImpl implements DishService {
     private DishFlavorMapper dishFlavorMapper;
 
     @Override
+    public void delete(List<Long> ids) {
+
+    }
+
+    @Override
     @Transactional
     public void saveDish(DishDTO dishDTO) {
         Dish dish = new Dish();
