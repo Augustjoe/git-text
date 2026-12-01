@@ -1,0 +1,1 @@
+Sumi DB Workbench file-write check.
