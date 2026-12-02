@@ -38,4 +38,7 @@ public interface DishMapper {
     void delete(Long id);
 
     void deleteIds(List<Long> ids);
+
+    @AutoFill(value = OperationType.UPDATE)
+    void updateDish(Dish dish);
 }
