@@ -1,4 +1,4 @@
-SELECT 1 AS sample_1;
+SELECT 101 AS sample_1;
 SELECT 2 AS sample_2;
 SELECT 3 AS sample_3;
 SELECT 4 AS sample_4;
